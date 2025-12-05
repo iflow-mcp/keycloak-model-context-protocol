@@ -1,5 +1,5 @@
 {
-  "name": "keycloak-model-context-protocol",
+  "name": "@iflow-mcp/keycloak-model-context-protocol",
   "version": "0.0.2",
   "description": "MCP server for Keycloak administration",
   "license": "MIT",
